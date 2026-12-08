@@ -1,0 +1,9 @@
+﻿fastapi
+uvicorn
+python-multipart
+pypdf
+rapidocr-onnxruntime
+pillow
+numpy
+pytest
+httpx

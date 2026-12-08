@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [ 3 0 R ] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 980 >>
+stream
+BT
+/F1 9 Tf
+60 760 Td
+13 TL
+(COMPUTER SOFT WARE PVT LTD) Tj
+T*
+(Plot 42, IT Park, Mumbai 400051) Tj
+T*
+(GSTIN 27AAAAP1339F1ZV) Tj
+T*
+(PAN AAAAP1339F) Tj
+T*
+() Tj
+T*
+(Invoice No: INV-2026-1042) Tj
+T*
+(Invoice Date: 15/01/2026) Tj
+T*
+(Due Date: 15/02/2026) Tj
+T*
+() Tj
+T*
+(Bill To: Northwind Traders Pvt Ltd) Tj
+T*
+(GSTIN 29ABCDE1457P2Z03) Tj
+T*
+(PAN ABCDE1457P) Tj
+T*
+() Tj
+T*
+(Description                          Qty  Rate        Amount) Tj
+T*
+(Wireless Keyboard                    2    1250.00     2500.00) Tj
+T*
+(USB-C Cable 2m                       3    250.00      750.00) Tj
+T*
+(Laptop Sleeve 15 inch                1    899.00      899.00) Tj
+T*
+() Tj
+T*
+(Subtotal                                              4149.00) Tj
+T*
+(CGST 9%                                               186.71) Tj
+T*
+(SGST 9%                                               186.71) Tj
+T*
+(Total                                    Rs. 4522.42) Tj
+T*
+() Tj
+T*
+(Thank you for your business.) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000243 00000 n 
+0000001273 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1343
+%%EOF

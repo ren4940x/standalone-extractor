@@ -1,0 +1,24 @@
+COMPUTER SOFT WARE PVT LTD
+Plot 42, IT Park, Mumbai 400051
+GSTIN 27AAAAP1339F1T5
+PAN AAAAP1339F
+
+Invoice No: INV-2026-1042
+Invoice Date: 15/01/2026
+Due Date: 15/02/2026
+
+Bill To: Northwind Traders Pvt Ltd
+GSTIN 29ABCDE1457P2Z1
+PAN ABCDE1457P
+
+Description                          Qty  Rate        Amount
+Wireless Keyboard                    2    1250.00     2500.00
+USB-C Cable 2m                       3    250.00      750.00
+Laptop Sleeve 15 inch                1    899.00      899.00
+
+Subtotal                                              4149.00
+CGST 9%                                               186.71
+SGST 9%                                               186.71
+Total                                    Rs. 4522.42
+
+Thank you for your business.
